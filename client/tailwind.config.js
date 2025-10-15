@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 export default {
     darkMode: ["class"],
-    content: [],
+	content: ["./src/**/*.{js,jsx,ts,tsx}"],
   theme: {
   	extend: {
   		borderRadius: {
@@ -53,6 +53,6 @@ export default {
   		}
   	}
   },
-  plugins: [require("tailwindcss-animate")],
+	plugins: [import("tailwindcss-animate")],
 }
 
