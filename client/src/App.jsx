@@ -10,7 +10,7 @@ function App() {
     <Router>
       <div className="min-h-screen flex flex-col bg-pink-50 dark:bg-gray-900 transition-colors">
         {/* Navbar */}
-        <nav className="flex justify-between items-center p-4 shadow-md bg-white dark:bg-gray-800">
+        <nav className="flex justify-between items-center p-4 shadow-md bg-white/70 dark:bg-gray-800/70 backdrop-blur-md">
           <h1 className="font-bold text-lg text-pink-600 dark:text-pink-300">
             Vismita Boutique
           </h1>
@@ -24,7 +24,7 @@ function App() {
         </nav>
 
         {/* Page Content */}
-        <main className="flex-1 flex items-center justify-center p-6">
+        <main className="flex-1 overflow-y-auto p-6">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/dresses" element={<Dresses />} />
